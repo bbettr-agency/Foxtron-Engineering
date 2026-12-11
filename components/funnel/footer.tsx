@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MapPin, Phone, Mail, Clock, Facebook, Instagram, Linkedin } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Facebook, Instagram, Linkedin, Star } from "lucide-react";
 import { Logo } from "@/components/ui/logo";
 import { site, nav, cta } from "@/config/site-config";
 import { servicePages } from "@/config/services-config";
@@ -37,6 +37,16 @@ export function Footer() {
                 </li>
               ))}
             </ul>
+          )}
+          {site.googleFavouritesUrl && (
+            <a
+              href={site.googleFavouritesUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-flex items-center gap-2 py-1 text-sm text-brand-steel transition-colors hover:text-brand-accentLight"
+            >
+              <Star size={15} aria-hidden /> Add Foxtron to your Google favourites
+            </a>
           )}
         </div>
 

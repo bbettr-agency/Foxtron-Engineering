@@ -65,6 +65,11 @@ export const site = {
   // Google Business Profile share/maps URL (schema `hasMap` + `sameAs`) – confirm with client.
   googleBusinessProfile: "",
 
+  // Google "Add to favourites" (Preferred Sources) — official deeplink only, no third-party
+  // script (keeps it privacy- and performance-safe). Surfaces in Top Stories / AI Overviews
+  // for users who favourite the domain. Empty string hides the footer link.
+  googleFavouritesUrl: "https://www.google.com/preferences/favorites?q=www.foxtronengineering.co.za",
+
   // Search-engine ownership verification tokens (rendered as <meta> tags when set).
   verification: {
     google: "", // Google Search Console HTML-tag token
